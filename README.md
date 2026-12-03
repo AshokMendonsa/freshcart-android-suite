@@ -45,9 +45,16 @@ Pre-built debug APKs for both Android applications are published on the [GitHub 
 
 Captured from the Android Studio `Pixel_8` emulator running the current debug builds:
 
-| Splash | Sign In | Categories | Cart | Admin |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/main_splash.png" width="150" alt="FreshCart Splash"/> | <img src="docs/screenshots/main_login.png" width="150" alt="FreshCart Sign In"/> | <img src="docs/screenshots/main_categories.png" width="150" alt="Browse Categories"/> | <img src="docs/screenshots/main_cart.png" width="150" alt="Cart Screen"/> | <img src="docs/screenshots/support_login.png" width="150" alt="Admin Portal Login"/> |
+<p align="center">
+  <img src="docs/screenshots/main_splash.png" width="18%" alt="FreshCart Splash" />
+  <img src="docs/screenshots/main_login.png" width="18%" alt="FreshCart Sign In" />
+  <img src="docs/screenshots/main_categories.png" width="18%" alt="Browse Categories" />
+  <img src="docs/screenshots/main_cart.png" width="18%" alt="Cart Screen" />
+  <img src="docs/screenshots/support_login.png" width="18%" alt="Admin Portal Login" />
+</p>
+<p align="center">
+  <sub>Left to right: Splash · Main Sign In · Categories &amp; Meal Kits · Cart Flow · Admin Portal</sub>
+</p>
 
 ---
 
