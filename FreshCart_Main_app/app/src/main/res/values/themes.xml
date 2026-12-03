@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!--  FRESHCART MAIN APP THEME v13.0            -->
+    <!--  Based on Material3 Light - Premium Green  -->
+    <!-- ══════════════════════════════════════════ -->
+
+    <style name="Theme.FreshCart" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary Brand Colors -->
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryVariant">@color/primary_green_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_green_surface</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorOnPrimaryContainer">@color/primary_green_dark</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/accent_teal</item>
+        <item name="colorSecondaryVariant">@color/accent_teal_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/bg_main</item>
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/bg_surface</item>
+
+        <!-- Error Colors -->
+        <item name="colorError">@color/status_danger</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/primary_green_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_background</item>
+
+        <!-- Window -->
+        <item name="android:windowBackground">@color/bg_main</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+
+        <!-- Shape System — rounder corners for premium look -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeSmall</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeMedium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeLarge</item>
+
+        <!-- Material Button style -->
+        <item name="materialButtonStyle">@style/FreshCart.Button</item>
+
+        <!-- Card style -->
+        <item name="materialCardViewStyle">@style/FreshCart.Card</item>
+
+        <!-- Text Input style -->
+        <item name="textInputStyle">@style/FreshCart.TextInput</item>
+
+    </style>
+
+    <!-- ── Shape System ── -->
+    <style name="ShapeSmall" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <style name="ShapeMedium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- ── Button Styles ── -->
+    <style name="FreshCart.Button" parent="Widget.Material3.Button">
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="shapeAppearance">@style/ShapeSmall</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="FreshCart.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="shapeAppearance">@style/ShapeSmall</item>
+        <item name="android:textSize">15sp</item>
+        <item name="strokeColor">@color/primary_green</item>
+    </style>
+
+    <style name="FreshCart.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/primary_green</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- ── Card Style ── -->
+    <style name="FreshCart.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/bg_card</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- ── Text Input Style ── -->
+    <style name="FreshCart.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxStrokeColor">@color/border_light</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/primary_green</item>
+    </style>
+
+    <!-- ── Chip Style ── -->
+    <style name="FreshCart.Chip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipCornerRadius">8dp</item>
+        <item name="chipBackgroundColor">@color/bg_chip</item>
+        <item name="android:textColor">@color/primary_green_dark</item>
+    </style>
+
+    <!-- ── Splash / No action bar ── -->
+    <style name="Theme.FreshCart.Splash" parent="Theme.FreshCart">
+        <item name="android:statusBarColor">@color/primary_green_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/primary_green_dark</item>
+    </style>
+
+    <!-- ── Dialog Style ── -->
+    <style name="FreshCart.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceMediumComponent">@style/ShapeLarge</item>
+        <item name="colorSurface">@color/bg_card</item>
+    </style>
+
+    <!-- ── Bottom Sheet ── -->
+    <style name="FreshCart.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearance">@style/ShapeLargeTop</item>
+    </style>
+
+    <!-- ── Shape System Extensions ── -->
+    <style name="ShapeLargeTop" parent="">
+        <item name="cornerFamilyTopLeft">rounded</item>
+        <item name="cornerFamilyTopRight">rounded</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ShapeRoundedImage12" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeRoundedImage14" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="ShapeRoundedImage18" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+</resources>

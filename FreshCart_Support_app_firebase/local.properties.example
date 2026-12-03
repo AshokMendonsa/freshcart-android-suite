@@ -1,0 +1,6 @@
+# Copy this file to local.properties and fill in your local paths and test keys.
+# Do not commit local.properties to version control.
+
+sdk.dir=/path/to/Android/Sdk
+STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key
+MAPS_API_KEY=your_google_maps_api_key

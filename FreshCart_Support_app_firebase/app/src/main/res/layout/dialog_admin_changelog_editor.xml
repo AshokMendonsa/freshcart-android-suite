@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Version *"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="4dp"/>
+
+    <EditText
+        android:id="@+id/etChangelogVersion"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="e.g. v2.3.1"
+        android:inputType="text"
+        android:background="@drawable/bg_edittext"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="14dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Title *"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="4dp"/>
+
+    <EditText
+        android:id="@+id/etChangelogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="e.g. July 2026 Update"
+        android:inputType="text"
+        android:background="@drawable/bg_edittext"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="14dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Type"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="4dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerChangelogType"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_spinner"
+        android:layout_marginBottom="14dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description * (use • for bullet points)"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="4dp"/>
+
+    <EditText
+        android:id="@+id/etChangelogDescription"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="• New feature added&#10;• Bug fix for login&#10;• Performance improvements"
+        android:inputType="textMultiLine"
+        android:gravity="top|start"
+        android:background="@drawable/bg_edittext"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        android:layout_marginBottom="14dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Active (visible to users)"
+            android:textSize="13sp"
+            android:textColor="@color/text_primary"/>
+
+        <Switch
+            android:id="@+id/switchChangelogActive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"/>
+    </LinearLayout>
+
+</LinearLayout>

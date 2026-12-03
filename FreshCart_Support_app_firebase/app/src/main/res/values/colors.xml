@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core DayNight Color Palette (Light Mode defaults) -->
+    <color name="background">#F9FAFB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="primary_green">#10B981</color>
+    <color name="primary_green_dark">#059669</color>
+    <color name="accent_green_light">#34D399</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_inverse">#FFFFFF</color>
+
+    <!-- Borders, Divider and Status Colors -->
+    <color name="border_dark">#E5E7EB</color>
+    <color name="divider_color">#E5E7EB</color>
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_preparing">#3B82F6</color>
+    <color name="status_ready">#10B981</color>
+    <color name="status_delivered">#10B981</color>
+
+    <!-- Classic Base Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Liquid Glass Colors -->
+    <color name="glass_white_border">#1A000000</color>
+    <color name="glass_white_fill_start">#0D000000</color>
+    <color name="glass_white_fill_end">#03000000</color>
+    <color name="glass_card_tint_start">#F3F4F6</color>
+    <color name="glass_card_tint_end">#E5E7EB</color>
+
+    <!-- Status Bar Customizations -->
+    <color name="classic_status_bar">#6200EE</color>
+    <bool name="is_light_status_bar">true</bool>
+
+    <!-- NEW — Extended Semantic Colors for UI Revamp -->
+    <color name="status_online">#10B981</color>
+    <color name="status_offline">#9CA3AF</color>
+    <color name="danger_red">#EF4444</color>
+    <color name="danger_red_light">#FEE2E2</color>
+    <color name="warning_amber">#F59E0B</color>
+    <color name="warning_amber_light">#FEF3C7</color>
+    <color name="info_blue">#3B82F6</color>
+    <color name="info_blue_light">#EFF6FF</color>
+    <color name="surface_elevated">#F3F4F6</color>
+    <color name="surface_secondary">#F3F4F6</color>
+    <color name="action_primary">#10B981</color>
+    <color name="action_secondary">#ECFDF5</color>
+    <color name="error_red">#EF4444</color>
+    <color name="nav_selected">#10B981</color>
+    <color name="nav_unselected">#6B7280</color>
+    <color name="test_tab_color">#8B5CF6</color>
+    <color name="test_tab_light">#EDE9FE</color>
+    <color name="card_border">#E5E7EB</color>
+    <color name="otp_box_bg">#F3F4F6</color>
+    <color name="metric_revenue">#10B981</color>
+    <color name="metric_orders">#3B82F6</color>
+    <color name="metric_users">#8B5CF6</color>
+    <color name="metric_status">#F59E0B</color>
+    <color name="quick_action_1">#ECFDF5</color>
+    <color name="quick_action_2">#EFF6FF</color>
+    <color name="quick_action_3">#FEF3C7</color>
+    <color name="quick_action_4">#EDE9FE</color>
+    <color name="quick_action_1_icon">#059669</color>
+    <color name="quick_action_2_icon">#2563EB</color>
+    <color name="quick_action_3_icon">#D97706</color>
+    <color name="quick_action_4_icon">#7C3AED</color>
+    <color name="delivery_accent">#F59E0B</color>
+    <color name="ticket_open">#EF4444</color>
+    <color name="ticket_resolved">#10B981</color>
+    <color name="driver_online_bg">#ECFDF5</color>
+    <color name="driver_offline_bg">#F9FAFB</color>
+
+    <!-- Superadmin New UI Colors -->
+    <color name="admin_header_bg">#475586</color>
+    <color name="system_status_bg">#B1C5FE</color>
+    <color name="system_status_text">#1B386C</color>
+    <color name="stat_card_bg">#E8EAEF</color>
+    <color name="action_list_bg">#E8EAEF</color>
+    <color name="action_pill_bg">#D7DDFB</color>
+    <color name="action_pill_text">#1E2C5A</color>
+    <color name="icon_gray">#4B5563</color>
+    <color name="border_light">#E5E7EB</color>
+    <!-- Quick Action Tile tokens -->
+    <color name="action_tile_bg">#E8E9EE</color>
+    <color name="tile_text_color">#111827</color>
+    <!-- Filter Chip Theme Tokens (Light Mode) -->
+    <color name="chip_unselected_bg">#F1F5F9</color>
+    <color name="chip_unselected_stroke">#CBD5E1</color>
+    <color name="chip_selected_bg">#DCFCE7</color>
+    <color name="chip_selected_text">#16A34A</color>
+    <color name="chip_unselected_text">#1E293B</color>
+</resources>

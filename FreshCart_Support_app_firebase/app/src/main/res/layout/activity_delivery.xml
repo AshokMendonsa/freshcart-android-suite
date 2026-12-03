@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_glass_bg"
+    android:padding="16.dp">
+
+    <!-- Top Header -->
+    <!-- Top Header -->
+    <RelativeLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentLeft="true"
+            android:layout_toLeftOf="@id/btnProfile">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FreshCart Admin"
+                android:textColor="@color/primary_green"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Delivery Control"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <!-- Profile Round Button -->
+        <ImageView
+            android:id="@+id/btnProfile"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/profile_circle_bg"
+            android:padding="8dp"
+            android:src="@drawable/ic_profile_minimal"
+            android:contentDescription="Profile Button"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true" />
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/headerLayout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Route Map Simulator Card (Glass/Opaque Grid) -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/glass_card_background"
+                android:padding="12dp">
+
+                    <TextView
+                        android:id="@+id/tvMapLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Active GPS Route Tracker"
+                        android:textColor="@color/text_primary"
+                        android:textSize="13sp"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentTop="true" />
+
+                    <!-- Navigation Action Button -->
+                    <Button
+                        android:id="@+id/btnNavigateGuest"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentTop="true"
+                        android:text="Navigate"
+                        android:drawableStart="@drawable/ic_map_minimal"
+                        android:drawableTint="@color/white"
+                        android:drawablePadding="6dp"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/white"
+                        android:background="@drawable/glass_button_primary"
+                        app:backgroundTint="@null"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:textSize="11sp"
+                        android:gravity="center" />
+
+                    <!-- Distance & ETA Labels -->
+                    <LinearLayout
+                        android:id="@+id/layoutDistanceInfo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_below="@id/tvMapLabel"
+                        android:layout_marginTop="8dp"
+                        android:weightSum="2">
+                        <TextView
+                            android:id="@+id/tvDistanceRemaining"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Distance: -- km remaining"
+                            android:textColor="@color/accent_green_light"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/poppins" />
+                        <TextView
+                            android:id="@+id/tvEstimatedEta"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="end"
+                            android:text="Estimated ETA: -- mins"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/poppins" />
+                    </LinearLayout>
+
+                    <!-- Dynamic Horizontal Progress Bar -->
+                    <ProgressBar
+                        android:id="@+id/pbDeliveryRoute"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="12dp"
+                        android:layout_below="@id/layoutDistanceInfo"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginHorizontal="8dp"
+                        android:max="100"
+                        android:progress="0"
+                        android:progressTint="@color/primary_green"
+                        android:progressBackgroundTint="@color/border_dark" />
+
+                    <!-- Start & Destination Markers -->
+                    <RelativeLayout
+                        android:id="@+id/layoutRouteMarkers"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/pbDeliveryRoute"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginHorizontal="8dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Store"
+                            android:drawableStart="@drawable/ic_home_minimal"
+                            android:drawableTint="@color/text_secondary"
+                            android:drawablePadding="4dp"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins"
+                            android:layout_alignParentLeft="true" />
+                        <TextView
+                            android:id="@+id/tvDeliveryAddressLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Delivery Location"
+                            android:drawableStart="@drawable/ic_map_minimal"
+                            android:drawableTint="@color/primary_green"
+                            android:drawablePadding="4dp"
+                            android:textColor="@color/primary_green"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins"
+                            android:layout_alignParentRight="true" />
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/tvRouteStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Routing Status: Ready to Assign"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/poppins"
+                        android:layout_alignParentBottom="true"
+                        android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+
+            <!-- Dispatch & Assignment Card (Glass Styled) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/glass_card_background"
+                android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Dispatcher Control"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Choose Delivery Partner:"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/poppins"
+                        android:layout_marginBottom="6dp" />
+
+                    <Spinner
+                        android:id="@+id/spinnerPartners"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/custom_input_bg"
+                        android:layout_marginBottom="16dp" />
+
+                    <Button
+                        android:id="@+id/btnAssignPartner"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Assign Partner &amp; Dispatch"
+                        android:textColor="@color/white"
+                        android:background="@drawable/glass_button_primary"
+                        app:backgroundTint="@null"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:textSize="14sp" />
+
+                    <Button
+                        android:id="@+id/btnAutoAssign"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Auto-Assign Nearest Driver"
+                        android:textColor="@color/white"
+                        android:background="@drawable/glass_button_secondary"
+                        app:backgroundTint="@null"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+
+            <!-- Delivery Progress Card (Glass Styled) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/glass_card_background"
+                android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Delivery Progress Updates"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginBottom="16dp">
+
+                        <Button
+                            android:id="@+id/btnOutForDelivery"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:layout_marginRight="4dp"
+                            android:text="Out for Delivery"
+                            android:textColor="@color/white"
+                            android:background="@drawable/glass_button_status_preparing"
+                            app:backgroundTint="@null"
+                            android:fontFamily="@font/poppins"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:enabled="false" />
+
+                        <Button
+                            android:id="@+id/btnMarkDelivered"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:layout_marginLeft="4dp"
+                            android:text="Mark Delivered"
+                            android:textColor="@color/white"
+                            android:background="@drawable/glass_button_status_ready"
+                            app:backgroundTint="@null"
+                            android:fontFamily="@font/poppins"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:enabled="false" />
+                    </LinearLayout>
+
+                    <!-- OTP verification container -->
+                    <LinearLayout
+                        android:id="@+id/layoutOtpContainer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Guest Verification (Simulated OTP)"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp"
+                            android:fontFamily="@font/poppins"
+                            android:layout_marginBottom="6dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <EditText
+                                android:id="@+id/etOtpCode"
+                                android:layout_width="0dp"
+                                android:layout_height="48dp"
+                                android:layout_weight="1"
+                                android:layout_marginRight="8dp"
+                                android:hint="Enter 4-Digit OTP"
+                                android:textColorHint="@color/text_secondary"
+                                android:textColor="@color/text_primary"
+                                android:background="@drawable/custom_input_bg"
+                                android:paddingHorizontal="12dp"
+                                android:textSize="14sp"
+                                android:fontFamily="@font/poppins"
+                                android:inputType="number"
+                                android:maxLength="4" />
+
+                            <Button
+                                android:id="@+id/btnVerifyOtp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="48dp"
+                                android:text="Verify Code"
+                                android:textColor="@color/white"
+                                android:background="@drawable/glass_button_primary"
+                                app:backgroundTint="@null"
+                                android:fontFamily="@font/poppins"
+                                android:textStyle="bold"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+            <!-- Demo Test Data Utility Card (Glass Styled) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/glass_card_background"
+                android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Demo Test Utility"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="If coordinates show not reachable or mock order is missing, tap this button to populate/reset the Firestore test database."
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/poppins"
+                        android:layout_marginBottom="12dp" />
+
+                    <Button
+                        android:id="@+id/btnPopulateTestData"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Populate &amp; Reset Demo Test Data"
+                        android:drawableStart="@drawable/ic_support_minimal"
+                        android:drawableTint="@color/white"
+                        android:drawablePadding="8dp"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="@color/white"
+                        android:background="@drawable/glass_button_secondary"
+                        app:backgroundTint="@null"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:textSize="13sp" />
+
+                    <Button
+                        android:id="@+id/btnSimulateArrived"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="12dp"
+                        android:text="Test Delivery Location (Simulate Arrived)"
+                        android:drawableStart="@drawable/ic_map_minimal"
+                        android:drawableTint="@color/white"
+                        android:drawablePadding="8dp"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/status_preparing"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:textSize="13sp" />
+
+                    <!-- Go to Sales Reports button moved here -->
+                    <Button
+                        android:id="@+id/btnGoToReports"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="12dp"
+                        android:text="Go to Sales Reports →"
+                        android:textColor="@color/white"
+                        android:background="@drawable/glass_button_secondary"
+                        app:backgroundTint="@null"
+                        android:fontFamily="@font/poppins"
+                        android:textStyle="bold"
+                        android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

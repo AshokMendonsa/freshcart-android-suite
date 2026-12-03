@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_sheet_top"
+    android:padding="20dp">
+
+    <!-- Top drag handle decoration -->
+    <View
+        android:layout_width="44dp"
+        android:layout_height="4dp"
+        android:background="@color/text_muted"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- Header with Title, Subtitle, and Close Button -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/btnDismissDialog"
+            android:layout_centerVertical="true">
+
+            <TextView
+                android:id="@+id/tvBottomSheetTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit Product Details"
+                android:textColor="@color/primary_green"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBottomSheetSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Syncs live across Customer App and Admin Suite"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnDismissDialog"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_close"
+            android:padding="6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Close dialog" />
+    </RelativeLayout>
+
+    <!-- SECTION 1: Image & Media -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PRODUCT IMAGE"
+        android:textColor="@color/primary_green_dark"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="6dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <FrameLayout
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_image_preview_container">
+
+            <ImageView
+                android:id="@+id/ivEditProductPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_box_minimal" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <Button
+                android:id="@+id/btnChangeProductImage"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:text="Choose from Device"
+                android:textColor="@color/white"
+                android:background="@drawable/bg_btn_green_dark"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="JPEG, PNG or WebP"
+                android:textColor="@color/text_muted"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Or Paste Direct Image URL:"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etProductImageUrl"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:hint="https://... or paste cloud image link"
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textSize="13sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="16dp"
+        android:inputType="textUri"
+        android:maxLines="1" />
+
+    <!-- SECTION 2: Basic Product Details -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PRODUCT INFORMATION"
+        android:textColor="@color/primary_green_dark"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Field: Product Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Product Name *"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etProductName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="e.g. Farm Fresh Green Peas"
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="12dp"
+        android:inputType="textCapWords"
+        android:maxLines="1" />
+
+    <!-- Field: Category -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category *"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spinnerProductCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etCustomProductCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Enter Custom Category Name"
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="12dp"
+        android:inputType="textCapWords"
+        android:maxLines="1"
+        android:visibility="gone" />
+
+    <!-- Field: Brand / Source / Origin -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Brand / Supplier / Origin"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="e.g. &apos;Local Vendor&apos; (for loose farm produce), &apos;Amul&apos;, &apos;Organic India&apos;"
+        android:textColor="@color/text_secondary"
+        android:textSize="11sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etProductBrand"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="e.g. Local Vendor, Farm Direct, Amul"
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="12dp"
+        android:inputType="textCapWords"
+        android:maxLines="1" />
+
+    <!-- Field: Unit / Quantity Size -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Unit / Measurement Package *"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="The selling quantity shown to customers (e.g. 1 kg, 500g, 1 piece, 1 Dozen)"
+        android:textColor="@color/text_secondary"
+        android:textSize="11sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etProductUnit"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="e.g. 1 kg, 500g, 1 piece, 1 Dozen"
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="12dp"
+        android:inputType="text"
+        android:maxLines="1" />
+
+    <!-- Field: Description -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Product Description (Optional)"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etProductDesc"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:hint="Tell customers about freshness, benefits, or origin..."
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_primary"
+        android:background="@drawable/bg_edittext_modern"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="16dp"
+        android:gravity="top"
+        android:inputType="textMultiLine" />
+
+    <!-- SECTION 3: Pricing & Inventory -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PRICING &amp; INVENTORY"
+        android:textColor="@color/primary_green_dark"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Price and Stock Side-by-Side with explicit labels -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selling Price (₹) *"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etProductPrice"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="₹ 0.00"
+                android:textColorHint="@color/text_muted"
+                android:textColor="@color/primary_green"
+                android:textStyle="bold"
+                android:background="@drawable/bg_edittext_modern"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins"
+                android:inputType="numberDecimal"
+                android:maxLines="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stock Units *"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etProductStock"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="0"
+                android:textColorHint="@color/text_muted"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:background="@drawable/bg_edittext_modern"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins"
+                android:inputType="number"
+                android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- SECTION 4: Live App Visibility & Status -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="APP VISIBILITY &amp; STATUS"
+        android:textColor="@color/primary_green_dark"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="8dp" />
+
+    <!-- In Stock Toggle -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_edittext_modern"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/switchProductInStock"
+            android:layout_centerVertical="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available In Stock"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Allows customers to add this item to cart"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchProductInStock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true" />
+    </RelativeLayout>
+
+    <!-- Active Status Toggle -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_edittext_modern"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/switchProductActive"
+            android:layout_centerVertical="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Published in Customer App"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Visible on homepage, search, &amp; catalog categories"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchProductActive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true" />
+    </RelativeLayout>
+
+    <!-- Save & Delete Action controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="32dp">
+
+        <ImageView
+            android:id="@+id/btnDeleteProduct"
+            android:layout_width="52dp"
+            android:layout_height="50dp"
+            android:padding="13dp"
+            android:src="@drawable/ic_trash_white"
+            android:background="@drawable/bg_btn_red"
+            android:layout_marginEnd="10dp"
+            android:contentDescription="Delete product"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnSaveProduct"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:text="Save &amp; Sync to App"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_btn_green"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:fontFamily="@font/poppins" />
+    </LinearLayout>
+
+</LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,6 @@
+# Copy this file to local.properties and fill in your local paths and test keys.
+# Do not commit local.properties to version control.
+
+sdk.dir=/path/to/Android/Sdk
+STRIPE_PUBLISHABLE_KEY=pk_test_your_stripe_publishable_key
+STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key

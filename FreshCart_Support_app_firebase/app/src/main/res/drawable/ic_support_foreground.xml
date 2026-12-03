@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Center Shield / Support Badge -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M54,26 C64,26 73,30 76,38 C76,54 66,69 54,76 C42,69 32,54 32,38 C35,30 44,26 54,26 Z" />
+
+    <!-- Shield Inner Contrast Outline -->
+    <path
+        android:strokeColor="#4ADE80"
+        android:strokeWidth="1.8"
+        android:fillColor="#00000000"
+        android:pathData="M54,28.5 C62.5,28.5 70.5,32 73.5,39 C73.5,52.5 64.5,65.5 54,72 C43.5,65.5 34.5,52.5 34.5,39 C37.5,32 45.5,28.5 54,28.5 Z" />
+
+    <!-- Headset Band Arch -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M42,48 C42,41 47,36 54,36 C61,36 66,41 66,48" />
+
+    <!-- Left Ear Cup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.5,46.5 h3.5 c1,0 1.8,0.8 1.8,1.8 v6.4 c0,1 -0.8,1.8 -1.8,1.8 h-3.5 c-1,0 -1.8,-0.8 -1.8,-1.8 v-6.4 c0,-1 0.8,-1.8 1.8,-1.8 z" />
+
+    <!-- Right Ear Cup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,46.5 h3.5 c1,0 1.8,0.8 1.8,1.8 v6.4 c0,1 -0.8,1.8 -1.8,1.8 h-3.5 c-1,0 -1.8,-0.8 -1.8,-1.8 v-6.4 c0,-1 0.8,-1.8 1.8,-1.8 z" />
+
+    <!-- Mic Stem & Microphone -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M67,54.5 v3 c0,3.5 -2.5,6 -6,6 h-3" />
+
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M58,63.5 h-2 c-0.8,0 -1.5,-0.7 -1.5,-1.5 v0 c0,-0.8 0.7,-1.5 1.5,-1.5 h2 c0.8,0 1.5,0.7 1.5,1.5 v0 c0,0.8 -0.7,1.5 -1.5,1.5 z" />
+
+    <!-- Central Fresh Spark / Star -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,43.5 L55.2,46.8 L58.5,48 L55.2,49.2 L54,52.5 L52.8,49.2 L49.5,48 L52.8,46.8 Z" />
+
+    <!-- "SUPPORT / ADMIN" Dot Indicator at bottom -->
+    <path
+        android:fillColor="#22C55E"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M54,82m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+</vector>

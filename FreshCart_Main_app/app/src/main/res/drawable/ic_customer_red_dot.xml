@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Outer Glow Circle -->
+    <path
+        android:fillColor="#33EF4444"
+        android:pathData="M18,18m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"/>
+    <!-- Red Pin Base -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M18,4C12.48,4 8,8.48 8,14c0,7.5 10,18 10,18s10,-10.5 10,-18c0,-5.52 -4.48,-10 -10,-10z"/>
+    <!-- Inner White Dot / Home Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,10c-2.21,0 -4,1.79 -4,4s1.79,4 4,4s4,-1.79 4,-4s-1.79,-4 -4,-4z"/>
+</vector>

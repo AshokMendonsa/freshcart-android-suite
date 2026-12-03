@@ -1,0 +1,2437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:fitsSystemWindows="true"
+
+    android:background="@drawable/bg_main_gradient">
+
+
+
+    <!-- MAIN TAB CONTENT HOST -->
+
+    <FrameLayout
+
+        android:id="@+id/tabContentHost"
+
+        android:layout_width="0dp"
+
+        android:layout_height="0dp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent">
+
+
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <!-- TAB 1: HOME                                         -->
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+
+            android:id="@+id/containerTabHome"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:visibility="visible">
+
+
+
+            <!-- ? MODERN PREMIUM HEADER ? -->
+
+            <com.google.android.material.appbar.AppBarLayout
+
+                android:id="@+id/homeAppBarLayout"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:background="@android:color/transparent"
+
+                app:elevation="0dp">
+
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:paddingTop="16dp"
+
+                    app:layout_scrollFlags="scroll|enterAlways">
+
+
+
+                    <!-- ROW 1: Greeting + Location and Actions -->
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:paddingHorizontal="16dp">
+
+
+
+                        <LinearLayout
+
+                            android:id="@+id/llGreetingBlock"
+
+                            android:layout_width="0dp"
+
+                            android:layout_height="wrap_content"
+
+                            android:orientation="vertical"
+
+                            app:layout_constraintStart_toStartOf="parent"
+
+                            app:layout_constraintTop_toTopOf="parent"
+
+                            app:layout_constraintBottom_toBottomOf="parent"
+
+                            app:layout_constraintEnd_toStartOf="@+id/llHeaderActions"
+
+                            android:layout_marginEnd="6dp">
+
+
+
+                            <!-- Greeting Line 1 -->
+
+                            <TextView
+
+                                android:id="@+id/tvGreetingDynamic"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:text="Welcome back,"
+
+                                android:textColor="@color/text_secondary"
+
+                                android:textSize="12sp"
+
+                                android:fontFamily="sans-serif-medium" />
+
+
+
+                            <!-- User Name Line 2 -->
+
+                            <TextView
+
+                                android:id="@+id/tvTopUserName"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:text="Guest"
+
+                                android:textColor="@color/text_primary"
+
+                                android:textSize="17sp"
+
+                                android:textStyle="bold"
+
+                                android:maxLines="1"
+
+                                android:ellipsize="end" />
+
+
+
+                            <!-- Location Pill -->
+
+                            <LinearLayout
+
+                                android:id="@+id/llLocationPill"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:layout_marginTop="2dp"
+
+                                android:orientation="horizontal"
+
+                                android:gravity="center_vertical"
+
+                                android:background="?android:attr/selectableItemBackground"
+
+                                android:paddingVertical="1dp">
+
+                                <ImageView
+
+                                    android:layout_width="12dp"
+
+                                    android:layout_height="12dp"
+
+                                    android:src="@drawable/ic_location"
+
+                                    app:tint="@color/primary_green" />
+
+                                <TextView
+
+                                    android:id="@+id/tvDeliveryLocation"
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:layout_marginStart="4dp"
+
+                                    android:text="Deliver to Home - Manipura"
+
+                                    android:textColor="@color/text_secondary"
+
+                                    android:textStyle="normal"
+
+                                    android:textSize="11sp"
+
+                                    android:maxLines="1"
+
+                                    android:ellipsize="end" />
+
+                                <ImageView
+
+                                    android:layout_width="10dp"
+
+                                    android:layout_height="10dp"
+
+                                    android:src="@drawable/ic_back"
+
+                                    android:rotation="-90"
+
+                                    app:tint="@color/text_secondary"
+
+                                    android:layout_marginStart="4dp" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+
+
+                        <!-- Actions -->
+
+                        <LinearLayout
+
+                            android:id="@+id/llHeaderActions"
+
+                            android:layout_width="wrap_content"
+
+                            android:layout_height="wrap_content"
+
+                            android:orientation="horizontal"
+
+                            android:gravity="center_vertical"
+
+                            app:layout_constraintEnd_toEndOf="parent"
+
+                            app:layout_constraintTop_toTopOf="parent"
+
+                            app:layout_constraintBottom_toBottomOf="parent">
+
+
+
+                            <!-- Subscribe to Elite Pass Icon Button -->
+
+                            <FrameLayout
+
+                                android:id="@+id/llLoyaltyPointsPill"
+
+                                android:layout_width="36dp"
+
+                                android:layout_height="36dp"
+
+                                android:layout_marginEnd="6dp"
+
+                                android:background="@drawable/bg_circle_gold_vip"
+
+                                android:elevation="2dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <ImageView
+
+                                    android:layout_width="18dp"
+
+                                    android:layout_height="18dp"
+
+                                    android:layout_gravity="center"
+
+                                    android:src="@drawable/ic_crown" />
+
+                            </FrameLayout>
+
+
+
+                            <FrameLayout
+
+                                android:id="@+id/btnDarkModeToggle"
+
+                                android:layout_width="36dp"
+
+                                android:layout_height="36dp"
+
+                                android:layout_marginEnd="6dp"
+
+                                android:background="@drawable/bg_circle_white"
+
+                                android:backgroundTint="@color/bg_card"
+
+                                android:elevation="2dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <ImageView
+
+                                    android:id="@+id/ivDarkModeIcon"
+
+                                    android:layout_width="18dp"
+
+                                    android:layout_height="18dp"
+
+                                    android:layout_gravity="center"
+
+                                    android:src="@drawable/ic_dark_mode"
+
+                                    app:tint="@color/text_primary" />
+
+                            </FrameLayout>
+
+
+
+                            <ImageView
+
+                                android:id="@+id/btnHeaderSignIn"
+
+                                android:layout_width="36dp"
+
+                                android:layout_height="36dp"
+
+                                android:layout_marginEnd="6dp"
+
+                                android:background="@drawable/bg_circle_white"
+
+                                android:backgroundTint="@color/bg_card"
+
+                                android:elevation="2dp"
+
+                                android:padding="9dp"
+
+                                android:src="@drawable/ic_person"
+
+                                app:tint="#16A34A" />
+
+
+
+                            <FrameLayout
+
+                                android:id="@+id/btnHeaderNotification"
+
+                                android:layout_width="36dp"
+
+                                android:layout_height="36dp"
+
+                                android:background="@drawable/bg_circle_white"
+
+                                android:backgroundTint="@color/bg_card"
+
+                                android:elevation="2dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <ImageView
+
+                                    android:layout_width="18dp"
+
+                                    android:layout_height="18dp"
+
+                                    android:layout_gravity="center"
+
+                                    android:src="@drawable/ic_notifications"
+
+                                    app:tint="@color/text_primary" />
+
+                                <TextView
+
+                                    android:id="@+id/tvNotificationBadge"
+
+                                    android:layout_width="14dp"
+
+                                    android:layout_height="14dp"
+
+                                    android:layout_gravity="top|end"
+
+                                    android:layout_marginTop="4dp"
+
+                                    android:layout_marginEnd="4dp"
+
+                                    android:background="@drawable/bg_notification_badge"
+
+                                    android:gravity="center"
+
+                                    android:textColor="#FFFFFF"
+
+                                    android:textSize="8sp"
+
+                                    android:textStyle="bold"
+
+                                    android:visibility="gone" />
+
+                            </FrameLayout>
+
+                        </LinearLayout>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+                    <!-- ══ CONCEPT 2 GLASS SEARCH & FILTERS CARD ══ -->
+
+                    <com.google.android.material.card.MaterialCardView
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginHorizontal="16dp"
+
+                        android:layout_marginTop="10dp"
+
+                        android:layout_marginBottom="6dp"
+
+                        app:cardCornerRadius="22dp"
+
+                        app:cardElevation="0dp"
+
+                        app:strokeWidth="1dp"
+
+                        app:strokeColor="@color/border_card"
+
+                        app:cardBackgroundColor="@color/bg_card">
+
+
+
+                        <LinearLayout
+
+                            android:layout_width="match_parent"
+
+                            android:layout_height="wrap_content"
+
+                            android:orientation="vertical"
+
+                            android:paddingHorizontal="12dp"
+
+                            android:paddingVertical="10dp">
+
+
+
+                            <!-- Search Input Row -->
+
+                            <LinearLayout
+
+                                android:layout_width="match_parent"
+
+                                android:layout_height="44dp"
+
+                                android:gravity="center_vertical"
+
+                                android:orientation="horizontal"
+
+                                android:paddingHorizontal="6dp">
+
+
+
+                                <ImageView
+
+                                    android:id="@+id/ivSearchIcon"
+
+                                    android:layout_width="20dp"
+
+                                    android:layout_height="20dp"
+
+                                    android:src="@drawable/ic_search"
+
+                                    app:tint="@color/text_secondary" />
+
+
+
+                                <EditText
+
+                                    android:id="@+id/etHomeSearch"
+
+                                    android:layout_width="0dp"
+
+                                    android:layout_height="match_parent"
+
+                                    android:layout_weight="1"
+
+                                    android:background="@null"
+
+                                    android:hint="Search organic groceries, fruits..."
+
+                                    android:textColorHint="@color/text_hint"
+
+                                    android:textColor="@color/text_primary"
+
+                                    android:textSize="14sp"
+
+                                    android:layout_marginStart="10dp"
+
+                                    android:singleLine="true"
+
+                                    android:imeOptions="actionSearch" />
+
+
+
+                                <ImageView
+
+                                    android:id="@+id/ivVoice"
+
+                                    android:layout_width="20dp"
+
+                                    android:layout_height="20dp"
+
+                                    android:src="@drawable/ic_mic"
+
+                                    app:tint="@color/accent_lime_dark" />
+
+                            </LinearLayout>
+
+
+
+                            <!-- Glowing Filter Chips Row -->
+
+                            <HorizontalScrollView
+
+                                android:layout_width="match_parent"
+
+                                android:layout_height="wrap_content"
+
+                                android:scrollbars="none"
+
+                                android:clipToPadding="false"
+
+                                android:layout_marginTop="8dp">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:orientation="horizontal"
+
+                                    android:gravity="center_vertical">
+
+
+
+                                    <!-- Chip 1: Organic (Selected Glow) -->
+
+                                    <LinearLayout
+
+                                        android:id="@+id/chipFilterOrganic"
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="32dp"
+
+                                        android:background="@drawable/bg_chip_glowing_selected"
+
+                                        android:gravity="center_vertical"
+
+                                        android:orientation="horizontal"
+
+                                        android:paddingHorizontal="12dp"
+
+                                        android:layout_marginEnd="8dp"
+
+                                        android:clickable="true"
+
+                                        android:focusable="true">
+
+                                        <TextView
+
+                                            android:layout_width="wrap_content"
+
+                                            android:layout_height="wrap_content"
+
+                                            android:text="Organic"
+
+                                            android:textColor="#121212"
+
+                                            android:textSize="12sp"
+
+                                            android:textStyle="bold" />
+
+                                    </LinearLayout>
+
+
+
+                                    <!-- Chip 2: Farm Fresh -->
+
+                                    <LinearLayout
+
+                                        android:id="@+id/chipFilterFarmFresh"
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="32dp"
+
+                                        android:background="@drawable/bg_chip_glowing"
+
+                                        android:gravity="center_vertical"
+
+                                        android:orientation="horizontal"
+
+                                        android:paddingHorizontal="12dp"
+
+                                        android:layout_marginEnd="8dp"
+
+                                        android:clickable="true"
+
+                                        android:focusable="true">
+
+                                        <TextView
+
+                                            android:layout_width="wrap_content"
+
+                                            android:layout_height="wrap_content"
+
+                                            android:text="Farm Fresh"
+
+                                            android:textColor="@color/text_primary"
+
+                                            android:textSize="12sp"
+
+                                            android:textStyle="bold" />
+
+                                    </LinearLayout>
+
+
+
+                                    <!-- Chip 3: Vegan -->
+
+                                    <LinearLayout
+
+                                        android:id="@+id/chipFilterVegan"
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="32dp"
+
+                                        android:background="@drawable/bg_chip_glowing"
+
+                                        android:gravity="center_vertical"
+
+                                        android:orientation="horizontal"
+
+                                        android:paddingHorizontal="12dp"
+
+                                        android:layout_marginEnd="8dp"
+
+                                        android:clickable="true"
+
+                                        android:focusable="true">
+
+                                        <TextView
+
+                                            android:layout_width="wrap_content"
+
+                                            android:layout_height="wrap_content"
+
+                                            android:text="Vegan"
+
+                                            android:textColor="@color/text_primary"
+
+                                            android:textSize="12sp"
+
+                                            android:textStyle="bold" />
+
+                                    </LinearLayout>
+
+
+
+                                    <!-- Chip 4: Deals -->
+
+                                    <LinearLayout
+
+                                        android:id="@+id/chipFilterDeals"
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="32dp"
+
+                                        android:background="@drawable/bg_chip_glowing"
+
+                                        android:gravity="center_vertical"
+
+                                        android:orientation="horizontal"
+
+                                        android:paddingHorizontal="12dp"
+
+                                        android:layout_marginEnd="8dp"
+
+                                        android:clickable="true"
+
+                                        android:focusable="true">
+
+                                        <TextView
+
+                                            android:layout_width="wrap_content"
+
+                                            android:layout_height="wrap_content"
+
+                                            android:text="Deals"
+
+                                            android:textColor="@color/text_primary"
+
+                                            android:textSize="12sp"
+
+                                            android:textStyle="bold" />
+
+                                    </LinearLayout>
+
+
+
+                                </LinearLayout>
+
+                            </HorizontalScrollView>
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                </LinearLayout>
+
+            </com.google.android.material.appbar.AppBarLayout>
+
+
+
+            <!-- ─── SCROLLABLE HOME CONTENT ─── -->
+
+            <androidx.core.widget.NestedScrollView
+
+                android:id="@+id/svHomeContent"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="match_parent"
+
+                android:fillViewport="true"
+
+                android:paddingBottom="130dp"
+
+                android:clipToPadding="false"
+
+                android:overScrollMode="never"
+
+                app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+
+
+                <LinearLayout
+
+                    android:baselineAligned="false"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:paddingBottom="130dp">
+
+
+
+                    <!-- HERO CAROUSEL BANNER -->
+
+                    <androidx.viewpager2.widget.ViewPager2
+
+                        android:id="@+id/vpHomeCarousel"
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="185dp"
+
+                        android:layout_marginHorizontal="16dp"
+
+                        android:layout_marginTop="12dp"
+
+                        android:clipToPadding="false"
+
+                        android:clipChildren="false" />
+
+
+
+                    <!-- Carousel Indicator Dots -->
+
+                    <LinearLayout
+
+                        android:id="@+id/llCarouselDots"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_gravity="center_horizontal"
+
+                        android:layout_marginTop="8dp"
+
+                        android:gravity="center"
+
+                        android:orientation="horizontal">
+
+
+
+                        <View
+
+                            android:id="@+id/dot0"
+
+                            android:layout_width="16dp"
+
+                            android:layout_height="6dp"
+
+                            android:layout_marginHorizontal="3dp"
+
+                            android:background="@drawable/bg_carousel_dot_inactive" />
+
+
+
+                        <View
+
+                            android:id="@+id/dot1"
+
+                            android:layout_width="16dp"
+
+                            android:layout_height="6dp"
+
+                            android:layout_marginHorizontal="3dp"
+
+                            android:background="@drawable/bg_carousel_dot_inactive" />
+
+
+
+                        <View
+
+                            android:id="@+id/dot2"
+
+                            android:layout_width="16dp"
+
+                            android:layout_height="6dp"
+
+                            android:layout_marginHorizontal="3dp"
+
+                            android:background="@drawable/bg_carousel_dot_inactive" />
+
+
+
+                        <View
+
+                            android:id="@+id/dot3"
+
+                            android:layout_width="20dp"
+
+                            android:layout_height="6dp"
+
+                            android:layout_marginHorizontal="3dp"
+
+                            android:background="@drawable/bg_carousel_dot_active" />
+
+                    </LinearLayout>
+
+
+
+                    <!-- DYNAMIC FLASH SALE BANNER -->
+
+                    <LinearLayout
+
+                        android:id="@+id/layoutFlashSale"
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginHorizontal="16dp"
+
+                        android:layout_marginTop="10dp"
+
+                        android:layout_marginBottom="4dp"
+
+                        android:background="@drawable/bg_flash_sale_banner"
+
+                        android:clickable="true"
+
+                        android:focusable="true"
+
+                        android:gravity="center_vertical"
+
+                        android:orientation="horizontal"
+
+                        android:paddingHorizontal="16dp"
+
+                        android:paddingVertical="12dp"
+
+                        android:visibility="gone">
+
+
+
+                        <LinearLayout
+
+                            android:layout_width="0dp"
+
+                            android:layout_height="wrap_content"
+
+                            android:layout_weight="1"
+
+                            android:orientation="vertical">
+
+
+
+                            <TextView
+
+                                android:id="@+id/tvFlashSaleTitle"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:text="FLASH SALE"
+
+                                android:textColor="#FFFFFF"
+
+                                android:textSize="15sp"
+
+                                android:textStyle="bold" />
+
+
+
+                            <TextView
+
+                                android:id="@+id/tvFlashSaleSub"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:layout_marginTop="2dp"
+
+                                android:text="Grab hot deals before time runs out!"
+
+                                android:textColor="#FFF7ED"
+
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+
+
+                        <!-- Countdown timer pills -->
+
+                        <LinearLayout
+
+                            android:id="@+id/llCountdown"
+
+                            android:layout_width="wrap_content"
+
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center_vertical"
+
+                            android:orientation="horizontal"
+
+                            android:visibility="visible">
+
+
+
+                            <TextView
+
+                                android:id="@+id/tvCountdownHours"
+
+                                android:layout_width="28dp"
+
+                                android:layout_height="28dp"
+
+                                android:background="@drawable/bg_countdown_pill"
+
+                                android:gravity="center"
+
+                                android:text="02"
+
+                                android:textColor="#FFFFFF"
+
+                                android:textSize="12sp"
+
+                                android:textStyle="bold" />
+
+
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:layout_marginHorizontal="3dp"
+
+                                android:text=":"
+
+                                android:textColor="#FFFFFF"
+
+                                android:textSize="13sp"
+
+                                android:textStyle="bold" />
+
+
+
+                            <TextView
+
+                                android:id="@+id/tvCountdownMins"
+
+                                android:layout_width="28dp"
+
+                                android:layout_height="28dp"
+
+                                android:background="@drawable/bg_countdown_pill"
+
+                                android:gravity="center"
+
+                                android:text="45"
+
+                                android:textColor="#FFFFFF"
+
+                                android:textSize="12sp"
+
+                                android:textStyle="bold" />
+
+
+
+                            <TextView
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+
+                                android:layout_marginHorizontal="3dp"
+
+                                android:text=":"
+
+                                android:textColor="#FFFFFF"
+
+                                android:textSize="13sp"
+
+                                android:textStyle="bold" />
+
+
+
+                            <TextView
+
+                                android:id="@+id/tvCountdownSecs"
+
+                                android:layout_width="28dp"
+
+                                android:layout_height="28dp"
+
+                                android:background="@drawable/bg_countdown_pill"
+
+                                android:gravity="center"
+
+                                android:text="18"
+
+                                android:textColor="#FFFFFF"
+
+                                android:textSize="12sp"
+
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+
+                    <!-- ══ SHOP BY CATEGORY SECTION ══ -->
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginStart="20dp"
+
+                        android:layout_marginTop="16dp"
+
+                        android:layout_marginBottom="12dp"
+
+                        android:text="Shop by Category"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="18sp"
+
+                        android:textStyle="bold"
+
+                        android:letterSpacing="-0.01" />
+
+
+
+                    <!-- 3x2 Category Cards Grid -->
+
+                    <LinearLayout
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginHorizontal="16dp"
+
+                        android:orientation="vertical">
+
+
+
+                        <!-- Row 1: All, Fruits, Veggies -->
+
+                        <LinearLayout
+
+                            android:layout_width="match_parent"
+
+                            android:layout_height="wrap_content"
+
+                            android:orientation="horizontal">
+
+
+
+                            <!-- Card 1: All -->
+
+                            <com.google.android.material.card.MaterialCardView
+
+                                android:id="@+id/chipCatAll"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="96dp"
+
+                                android:layout_weight="1"
+
+                                android:layout_marginEnd="8dp"
+
+                                app:cardCornerRadius="20dp"
+
+                                app:cardElevation="2dp"
+
+                                app:strokeWidth="1dp"
+
+                                app:strokeColor="@color/border_card"
+
+                                app:cardBackgroundColor="@color/bg_card"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="match_parent"
+
+                                    android:layout_height="match_parent"
+
+                                    android:gravity="center"
+
+                                    android:orientation="vertical">
+
+
+
+                                    <com.google.android.material.card.MaterialCardView
+
+                                        android:layout_width="44dp"
+
+                                        android:layout_height="44dp"
+
+                                        app:cardCornerRadius="12dp"
+
+                                        app:cardElevation="0dp"
+
+                                        app:strokeWidth="0dp"
+
+                                        app:cardBackgroundColor="@color/bg_surface">
+
+                                        <ImageView
+
+                                            android:layout_width="match_parent"
+
+                                            android:layout_height="match_parent"
+
+                                            android:padding="5dp"
+
+                                            android:scaleType="centerInside"
+
+                                            android:src="@drawable/all_category" />
+
+                                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                                    <TextView
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="wrap_content"
+
+                                        android:layout_marginTop="6dp"
+
+                                        android:text="All"
+
+                                        android:textColor="@color/text_primary"
+
+                                        android:textSize="12sp"
+
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+
+
+                            <!-- Card 2: Fruits -->
+
+                            <com.google.android.material.card.MaterialCardView
+
+                                android:id="@+id/catFruits"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="96dp"
+
+                                android:layout_weight="1"
+
+                                android:layout_marginEnd="8dp"
+
+                                app:cardCornerRadius="20dp"
+
+                                app:cardElevation="2dp"
+
+                                app:strokeWidth="1dp"
+
+                                app:strokeColor="@color/border_card"
+
+                                app:cardBackgroundColor="@color/bg_card"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="match_parent"
+
+                                    android:layout_height="match_parent"
+
+                                    android:gravity="center"
+
+                                    android:orientation="vertical">
+
+
+
+                                    <com.google.android.material.card.MaterialCardView
+
+                                        android:layout_width="44dp"
+
+                                        android:layout_height="44dp"
+
+                                        app:cardCornerRadius="12dp"
+
+                                        app:cardElevation="0dp"
+
+                                        app:strokeWidth="0dp"
+
+                                        app:cardBackgroundColor="@color/bg_surface">
+
+                                        <ImageView
+
+                                            android:layout_width="match_parent"
+
+                                            android:layout_height="match_parent"
+
+                                            android:padding="5dp"
+
+                                            android:scaleType="centerInside"
+
+                                            android:src="@drawable/fruit_category" />
+
+                                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                                    <TextView
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="wrap_content"
+
+                                        android:layout_marginTop="6dp"
+
+                                        android:text="Fruits"
+
+                                        android:textColor="@color/text_primary"
+
+                                        android:textSize="12sp"
+
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+
+
+                            <!-- Card 3: Veggies -->
+
+                            <com.google.android.material.card.MaterialCardView
+
+                                android:id="@+id/catVegetables"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="96dp"
+
+                                android:layout_weight="1"
+
+                                app:cardCornerRadius="20dp"
+
+                                app:cardElevation="2dp"
+
+                                app:strokeWidth="1dp"
+
+                                app:strokeColor="@color/border_card"
+
+                                app:cardBackgroundColor="@color/bg_card"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="match_parent"
+
+                                    android:layout_height="match_parent"
+
+                                    android:gravity="center"
+
+                                    android:orientation="vertical">
+
+
+
+                                    <com.google.android.material.card.MaterialCardView
+
+                                        android:layout_width="44dp"
+
+                                        android:layout_height="44dp"
+
+                                        app:cardCornerRadius="12dp"
+
+                                        app:cardElevation="0dp"
+
+                                        app:strokeWidth="0dp"
+
+                                        app:cardBackgroundColor="@color/bg_surface">
+
+                                        <ImageView
+
+                                            android:layout_width="match_parent"
+
+                                            android:layout_height="match_parent"
+
+                                            android:padding="5dp"
+
+                                            android:scaleType="centerInside"
+
+                                            android:src="@drawable/vegetable_category" />
+
+                                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                                    <TextView
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="wrap_content"
+
+                                        android:layout_marginTop="6dp"
+
+                                        android:text="Veggies"
+
+                                        android:textColor="@color/text_primary"
+
+                                        android:textSize="12sp"
+
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                        </LinearLayout>
+
+
+
+                        <!-- Row 2: Dairy, Bakery, Grains -->
+
+                        <LinearLayout
+
+                            android:layout_width="match_parent"
+
+                            android:layout_height="wrap_content"
+
+                            android:layout_marginTop="10dp"
+
+                            android:orientation="horizontal">
+
+
+
+                            <!-- Card 4: Dairy -->
+
+                            <com.google.android.material.card.MaterialCardView
+
+                                android:id="@+id/catDairy"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="96dp"
+
+                                android:layout_weight="1"
+
+                                android:layout_marginEnd="8dp"
+
+                                app:cardCornerRadius="20dp"
+
+                                app:cardElevation="2dp"
+
+                                app:strokeWidth="1dp"
+
+                                app:strokeColor="@color/border_card"
+
+                                app:cardBackgroundColor="@color/bg_card"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="match_parent"
+
+                                    android:layout_height="match_parent"
+
+                                    android:gravity="center"
+
+                                    android:orientation="vertical">
+
+
+
+                                    <com.google.android.material.card.MaterialCardView
+
+                                        android:layout_width="44dp"
+
+                                        android:layout_height="44dp"
+
+                                        app:cardCornerRadius="12dp"
+
+                                        app:cardElevation="0dp"
+
+                                        app:strokeWidth="0dp"
+
+                                        app:cardBackgroundColor="@color/bg_surface">
+
+                                        <ImageView
+
+                                            android:layout_width="match_parent"
+
+                                            android:layout_height="match_parent"
+
+                                            android:padding="5dp"
+
+                                            android:scaleType="centerInside"
+
+                                            android:src="@drawable/dairy_category" />
+
+                                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                                    <TextView
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="wrap_content"
+
+                                        android:layout_marginTop="6dp"
+
+                                        android:text="Dairy"
+
+                                        android:textColor="@color/text_primary"
+
+                                        android:textSize="12sp"
+
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+
+
+                            <!-- Card 5: Bakery -->
+
+                            <com.google.android.material.card.MaterialCardView
+
+                                android:id="@+id/chipCatBakery"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="96dp"
+
+                                android:layout_weight="1"
+
+                                android:layout_marginEnd="8dp"
+
+                                app:cardCornerRadius="20dp"
+
+                                app:cardElevation="2dp"
+
+                                app:strokeWidth="1dp"
+
+                                app:strokeColor="@color/border_card"
+
+                                app:cardBackgroundColor="@color/bg_card"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="match_parent"
+
+                                    android:layout_height="match_parent"
+
+                                    android:gravity="center"
+
+                                    android:orientation="vertical">
+
+
+
+                                    <com.google.android.material.card.MaterialCardView
+
+                                        android:layout_width="44dp"
+
+                                        android:layout_height="44dp"
+
+                                        app:cardCornerRadius="12dp"
+
+                                        app:cardElevation="0dp"
+
+                                        app:strokeWidth="0dp"
+
+                                        app:cardBackgroundColor="@color/bg_surface">
+
+                                        <ImageView
+
+                                            android:layout_width="match_parent"
+
+                                            android:layout_height="match_parent"
+
+                                            android:padding="5dp"
+
+                                            android:scaleType="centerInside"
+
+                                            android:src="@drawable/bakery_category" />
+
+                                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                                    <TextView
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="wrap_content"
+
+                                        android:layout_marginTop="6dp"
+
+                                        android:text="Bakery"
+
+                                        android:textColor="@color/text_primary"
+
+                                        android:textSize="12sp"
+
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+
+
+                            <!-- Card 6: Grains -->
+
+                            <com.google.android.material.card.MaterialCardView
+
+                                android:id="@+id/chipCatGrains"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="96dp"
+
+                                android:layout_weight="1"
+
+                                app:cardCornerRadius="20dp"
+
+                                app:cardElevation="2dp"
+
+                                app:strokeWidth="1dp"
+
+                                app:strokeColor="@color/border_card"
+
+                                app:cardBackgroundColor="@color/bg_card"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+
+
+                                <LinearLayout
+
+                                    android:layout_width="match_parent"
+
+                                    android:layout_height="match_parent"
+
+                                    android:gravity="center"
+
+                                    android:orientation="vertical">
+
+
+
+                                    <com.google.android.material.card.MaterialCardView
+
+                                        android:layout_width="44dp"
+
+                                        android:layout_height="44dp"
+
+                                        app:cardCornerRadius="12dp"
+
+                                        app:cardElevation="0dp"
+
+                                        app:strokeWidth="0dp"
+
+                                        app:cardBackgroundColor="@color/bg_surface">
+
+                                        <ImageView
+
+                                            android:layout_width="match_parent"
+
+                                            android:layout_height="match_parent"
+
+                                            android:padding="5dp"
+
+                                            android:scaleType="centerInside"
+
+                                            android:src="@drawable/grains_category" />
+
+                                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                                    <TextView
+
+                                        android:layout_width="wrap_content"
+
+                                        android:layout_height="wrap_content"
+
+                                        android:layout_marginTop="6dp"
+
+                                        android:text="Grains"
+
+                                        android:textColor="@color/text_primary"
+
+                                        android:textSize="12sp"
+
+                                        android:textStyle="bold" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+
+                    <!-- 🎁 PROMO BANNER CARD (COMPACT DYNAMIC PUSH PROMO) 🎁 -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cardPromoBanner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginTop="10dp"
+                        android:visibility="gone"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        app:cardCornerRadius="20dp"
+                        app:cardElevation="2dp"
+                        app:strokeWidth="1dp"
+                        app:strokeColor="#26FFFFFF"
+                        app:cardBackgroundColor="@android:color/transparent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingVertical="10dp"
+                            android:paddingHorizontal="14dp"
+                            android:background="@drawable/bg_promo_banner">
+
+                            <!-- Subtle ambient luminous glow -->
+                            <View
+                                android:layout_width="100dp"
+                                android:layout_height="100dp"
+                                android:background="@drawable/bg_promo_glow_circle"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+
+                            <LinearLayout
+                                android:baselineAligned="false"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:paddingStart="2dp"
+                                android:paddingEnd="10dp"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintEnd_toStartOf="@id/cardPromoImg"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent">
+
+                                <TextView
+                                    android:id="@+id/tvPromoTag"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/bg_promo_tag"
+                                    android:paddingHorizontal="8dp"
+                                    android:paddingVertical="2.5dp"
+                                    android:text="⭐ SPECIAL OFFER"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="10.5sp"
+                                    android:textStyle="bold"
+                                    android:letterSpacing="0.03"
+                                    android:singleLine="true"
+                                    android:ellipsize="end"
+                                    android:includeFontPadding="false" />
+
+                                <TextView
+                                    android:id="@+id/tvPromoTitle"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="3dp"
+                                    android:text="25% OFF!"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold"
+                                    android:maxLines="2"
+                                    android:ellipsize="end"
+                                    android:lineSpacingExtra="1dp" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnPromoShopNow"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="30dp"
+                                    android:layout_marginTop="5dp"
+                                    android:text="Shop Now"
+                                    app:icon="@drawable/ic_arrow_forward"
+                                    app:iconGravity="textEnd"
+                                    app:iconTint="#059669"
+                                    app:iconSize="14dp"
+                                    app:iconPadding="4dp"
+                                    android:textSize="11.5sp"
+                                    android:textColor="#059669"
+                                    android:textAllCaps="false"
+                                    android:textStyle="bold"
+                                    android:insetTop="0dp"
+                                    android:insetBottom="0dp"
+                                    android:paddingHorizontal="13dp"
+                                    app:backgroundTint="#FFFFFF"
+                                    app:cornerRadius="15dp"
+                                    app:elevation="2dp"
+                                    app:rippleColor="#26059669" />
+                            </LinearLayout>
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/cardPromoImg"
+                                android:layout_width="72dp"
+                                android:layout_height="72dp"
+                                android:layout_marginEnd="2dp"
+                                app:cardBackgroundColor="#FFFFFF"
+                                app:cardCornerRadius="36dp"
+                                app:cardElevation="2dp"
+                                app:strokeWidth="1.5dp"
+                                app:strokeColor="#33FFFFFF"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent">
+
+                                <ImageView
+                                    android:id="@+id/ivPromoImage"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:padding="5dp"
+                                    android:scaleType="fitCenter"
+                                    android:src="@drawable/fruit_category" />
+                            </com.google.android.material.card.MaterialCardView>
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <!-- ══ HORIZONTAL CATEGORY FILTERS ROW ══ -->
+
+                    <HorizontalScrollView
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="14dp"
+
+                        android:paddingStart="16dp"
+
+                        android:paddingEnd="16dp"
+
+                        android:scrollbars="none"
+
+                        android:clipToPadding="false">
+
+
+
+                        <LinearLayout
+
+                            android:layout_width="wrap_content"
+
+                            android:layout_height="wrap_content"
+
+                            android:orientation="horizontal"
+
+                            android:gravity="center_vertical">
+
+
+
+                            <!-- Filter 1: Organic (Selected) -->
+
+                            <LinearLayout
+
+                                android:id="@+id/chipFilterOrganic2"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="34dp"
+
+                                android:background="@drawable/bg_chip_glowing_selected"
+
+                                android:gravity="center_vertical"
+
+                                android:orientation="horizontal"
+
+                                android:paddingHorizontal="14dp"
+
+                                android:layout_marginEnd="8dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:text="Organic"
+
+                                    android:textColor="#121212"
+
+                                    android:textSize="12sp"
+
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+
+
+                            <!-- Filter 2: Under Rs.100 -->
+
+                            <LinearLayout
+
+                                android:id="@+id/chipFilterUnder100"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="34dp"
+
+                                android:background="@drawable/bg_chip_glowing"
+
+                                android:gravity="center_vertical"
+
+                                android:orientation="horizontal"
+
+                                android:paddingHorizontal="14dp"
+
+                                android:layout_marginEnd="8dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:text="Under Rs.100"
+
+                                    android:textColor="@color/text_primary"
+
+                                    android:textSize="12sp"
+
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+
+
+                            <!-- Filter 3: Freshly Picked -->
+
+                            <LinearLayout
+
+                                android:id="@+id/chipFilterFreshlyPicked"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="34dp"
+
+                                android:background="@drawable/bg_chip_glowing"
+
+                                android:gravity="center_vertical"
+
+                                android:orientation="horizontal"
+
+                                android:paddingHorizontal="14dp"
+
+                                android:layout_marginEnd="8dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:text="Freshly Picked"
+
+                                    android:textColor="@color/text_primary"
+
+                                    android:textSize="12sp"
+
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+
+
+                            <!-- Filter 4: Local -->
+
+                            <LinearLayout
+
+                                android:id="@+id/chipFilterLocal"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="34dp"
+
+                                android:background="@drawable/bg_chip_glowing"
+
+                                android:gravity="center_vertical"
+
+                                android:orientation="horizontal"
+
+                                android:paddingHorizontal="14dp"
+
+                                android:layout_marginEnd="8dp"
+
+                                android:clickable="true"
+
+                                android:focusable="true">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:text="Local"
+
+                                    android:textColor="@color/text_primary"
+
+                                    android:textSize="12sp"
+
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </HorizontalScrollView>
+
+
+
+                    <!-- ══ CURATED FOR YOU SECTION ══ -->
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginStart="20dp"
+
+                        android:layout_marginTop="20dp"
+
+                        android:layout_marginBottom="8dp"
+
+                        android:text="Curated for You"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="20sp"
+
+                        android:textStyle="bold"
+
+                        android:letterSpacing="-0.01" />
+
+
+
+                    <!-- 2-Column Product Grid -->
+
+                    <androidx.recyclerview.widget.RecyclerView
+
+                        android:id="@+id/rvHomeFeaturedProducts"
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginHorizontal="8dp"
+
+                        android:nestedScrollingEnabled="false" />
+
+
+
+                    <!-- ══ REFERRAL BANNER ══ -->
+
+                    <com.google.android.material.card.MaterialCardView
+
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginHorizontal="16dp"
+
+                        android:layout_marginTop="20dp"
+
+                        app:cardCornerRadius="20dp"
+
+                        app:cardElevation="2dp"
+
+                        app:strokeWidth="1dp"
+
+                        app:strokeColor="@color/border_card"
+
+                        app:cardBackgroundColor="@color/bg_card">
+
+
+
+                        <LinearLayout
+
+                            android:baselineAligned="false"
+
+                            android:layout_width="match_parent"
+
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center_vertical"
+
+                            android:orientation="horizontal"
+
+                            android:padding="20dp">
+
+
+
+                            <LinearLayout
+
+                                android:baselineAligned="false"
+
+                                android:layout_width="0dp"
+
+                                android:layout_height="wrap_content"
+
+                                android:layout_weight="1"
+
+                                android:orientation="vertical">
+
+
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:text="Refer &amp; Earn"
+
+                                    android:textColor="@color/text_primary"
+
+                                    android:textSize="17sp"
+
+                                    android:textStyle="bold" />
+
+
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+
+                                    android:layout_height="wrap_content"
+
+                                    android:layout_marginTop="4dp"
+
+                                    android:text="Invite friends and earn\nRs.50 credit each time!"
+
+                                    android:textColor="@color/text_secondary"
+
+                                    android:textSize="12sp" />
+
+                            </LinearLayout>
+
+
+
+                            <com.google.android.material.button.MaterialButton
+
+                                android:id="@+id/btnReferNow"
+
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="40dp"
+
+                                android:layout_marginStart="12dp"
+
+                                android:text="Invite"
+
+                                android:textColor="#121212"
+
+                                android:textSize="13sp"
+
+                                android:textStyle="bold"
+
+                                android:textAllCaps="false"
+
+                                android:insetTop="0dp"
+
+                                android:insetBottom="0dp"
+
+                                android:paddingHorizontal="16dp"
+
+                                app:backgroundTint="@color/accent_lime"
+
+                                app:cornerRadius="20dp"
+
+                                app:elevation="0dp" />
+
+
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+
+
+                </LinearLayout>
+
+            </androidx.core.widget.NestedScrollView>
+
+
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <!-- TAB 2: CATEGORIES                                   -->
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <LinearLayout
+
+        android:baselineAligned="false"
+
+            android:id="@+id/containerTabCategories"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/activity_categories_modern" />
+
+        </LinearLayout>
+
+
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <!-- ======================================================================= -->
+
+        <!-- TAB 3: CART                                                             -->
+
+        <!-- ======================================================================= -->
+
+        <FrameLayout
+
+            android:id="@+id/containerTabCart"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_cart" />
+
+        </FrameLayout>
+
+
+
+        <!-- ======================================================================= -->
+
+        <!-- TAB 4: ORDERS                                                           -->
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <LinearLayout
+
+        android:baselineAligned="false"
+
+            android:id="@+id/containerTabOrders"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/activity_order_history" />
+
+        </LinearLayout>
+
+
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <!-- TAB 5: PROFILE                                      -->
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <LinearLayout
+
+        android:baselineAligned="false"
+
+            android:id="@+id/containerTabProfile"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_profile" />
+
+        </LinearLayout>
+
+
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <!-- VENDOR TABS                                         -->
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <LinearLayout
+
+            android:id="@+id/containerTabVendorDashboard"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_vendor_dashboard" />
+
+        </LinearLayout>
+
+        
+
+        <LinearLayout
+
+            android:id="@+id/containerTabVendorOrders"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_vendor_orders" />
+
+        </LinearLayout>
+
+        
+
+        <LinearLayout
+
+            android:id="@+id/containerTabVendorInventory"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_vendor_inventory" />
+
+        </LinearLayout>
+
+
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <!-- DELIVERY TABS                                       -->
+
+        <!-- ═══════════════════════════════════════════════════ -->
+
+        <LinearLayout
+
+            android:id="@+id/containerTabDeliveryDashboard"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_delivery_dashboard" />
+
+        </LinearLayout>
+
+        
+
+        <LinearLayout
+
+            android:id="@+id/containerTabDeliveryOrders"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            android:visibility="gone">
+
+            <include layout="@layout/view_tab_delivery_orders" />
+
+        </LinearLayout>
+
+
+
+    </FrameLayout>
+
+
+
+    <!-- CUSTOM GLASSMORPHIC BOTTOM NAV BAR -->
+
+    <include layout="@layout/layout_universal_bottom_nav" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

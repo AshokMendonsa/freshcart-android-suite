@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreshCart</string>
+    
+    
+    <string name="browse_categories">Browse Categories</string>
+    <string name="find_what_you_need">Find what you need </string>
+    <string name="twelve_categories">12 Categories</string>
+    <string name="search_categories">Search categories...</string>
+    <string name="browse_popular">Browse Popular</string>
+    <string name="organic"> Organic</string>
+    <string name="ninety_five_fresh_picks">95+ fresh picks</string>
+    <string name="shop_now">Shop</string>
+    <string name="todays_sale"> Today\'s Sale</string>
+    <string name="up_to_40_off_fruits">Up to 40% off fruits</string>
+    <string name="all_categories">All Categories</string>
+    <string name="twelve_total">12 total</string>
+    <string name="browse_all">Browse All</string>
+    <string name="cant_find_what_you_need">Can\'t find what you need? \nBrowse ALL products instead</string>
+<string name="organic_badge"> Organic</string><string name="fresh_picks_95">95+ fresh picks</string><string name="discount_up_to_40">Up to 40% off fruits</string></resources>

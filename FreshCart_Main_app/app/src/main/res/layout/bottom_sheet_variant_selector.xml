@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Drag Handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="#D1D5DB"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Quantity"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Variant Options (RadioGroup) -->
+    <RadioGroup
+        android:id="@+id/rgVariants"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbVariant1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="500g - Rs.70"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp"
+            android:buttonTint="#16A34A" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E5E7EB" />
+
+        <RadioButton
+            android:id="@+id/rbVariant2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1kg - Rs.140"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp"
+            android:buttonTint="#16A34A"
+            android:checked="true" />
+            
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E5E7EB" />
+
+        <RadioButton
+            android:id="@+id/rbVariant3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2kg - Rs.270 (Save Rs.10)"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:paddingVertical="12dp"
+            android:buttonTint="#16A34A" />
+    </RadioGroup>
+
+    <!-- Action Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfirmAdd"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#16A34A"
+        android:text="Add to Cart"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

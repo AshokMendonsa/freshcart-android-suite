@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active / selected item: green -->
+    <item android:color="#16A34A" android:state_checked="true" />
+    <!-- Inactive items: dark gray so text/icon is clearly visible -->
+    <item android:color="#374151" />
+</selector>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Deep dark slate gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#0B0914"
+                android:centerColor="#111524"
+                android:endColor="#08141B"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Glowing violet/purple orb in top right -->
+    <item android:top="-100dp" android:right="-100dp" android:width="350dp" android:height="350dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="220dp"
+                android:startColor="#1E6B46C1"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+    <!-- Glowing teal/emerald orb in bottom left -->
+    <item android:bottom="-120dp" android:left="-100dp" android:width="380dp" android:height="380dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="240dp"
+                android:startColor="#1B0D9488"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:baselineAligned="false" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Banner Title (e.g. 50% Off Fresh Fruits)"
+        android:inputType="text"
+        android:background="@drawable/bg_promo_code"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etImageUrl"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Image URL"
+        android:inputType="textUri"
+        android:background="@drawable/bg_promo_code"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etCategory"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Target Category (e.g. Fruits, All)"
+        android:inputType="text"
+        android:background="@drawable/bg_promo_code"
+        android:padding="12dp" />
+
+</LinearLayout>

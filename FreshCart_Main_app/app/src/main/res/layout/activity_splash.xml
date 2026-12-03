@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_modern">
+
+    <!-- Outer Ambient Glow Radial Circle -->
+    <View
+        android:id="@+id/splashGlowCircleOuter"
+        android:layout_width="340dp"
+        android:layout_height="340dp"
+        android:background="@drawable/bg_splash_glow_large"
+        android:alpha="0"
+        android:scaleX="0.4"
+        android:scaleY="0.4"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper" />
+
+    <!-- Inner Ambient Glowing Radial Circle -->
+    <View
+        android:id="@+id/splashGlowCircle"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:background="@drawable/bg_splash_glow_circle"
+        android:alpha="0"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper" />
+
+    <!-- Fusion Flash Wave Ring -->
+    <View
+        android:id="@+id/splashBurstRing"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:background="@drawable/bg_splash_glow_large"
+        android:alpha="0"
+        android:scaleX="0.1"
+        android:scaleY="0.1"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper" />
+
+    <!-- Orbiting Veggies & Fruits Assembly Elements -->
+    <!-- 1. Avocado (Top-Left) -->
+    <FrameLayout
+        android:id="@+id/produceAvocado"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_avocado" />
+    </FrameLayout>
+
+    <!-- 2. Strawberry (Top-Right) -->
+    <FrameLayout
+        android:id="@+id/produceStrawberry"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_strawberry" />
+    </FrameLayout>
+
+    <!-- 3. Carrot (Right) -->
+    <FrameLayout
+        android:id="@+id/produceCarrot"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_carrot" />
+    </FrameLayout>
+
+    <!-- 4. Broccoli (Bottom-Right) -->
+    <FrameLayout
+        android:id="@+id/produceBroccoli"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_broccoli" />
+    </FrameLayout>
+
+    <!-- 5. Orange (Bottom) -->
+    <FrameLayout
+        android:id="@+id/produceOrange"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_orange" />
+    </FrameLayout>
+
+    <!-- 6. Apple (Bottom-Left) -->
+    <FrameLayout
+        android:id="@+id/produceApple"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_apple" />
+    </FrameLayout>
+
+    <!-- 7. Tomato (Left) -->
+    <FrameLayout
+        android:id="@+id/produceTomato"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_tomato" />
+    </FrameLayout>
+
+    <!-- 8. Grapes (Top) -->
+    <FrameLayout
+        android:id="@+id/produceGrapes"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_produce_orb"
+        android:padding="8dp"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="@id/splashHeroWrapper"
+        app:layout_constraintBottom_toBottomOf="@id/splashHeroWrapper"
+        app:layout_constraintStart_toStartOf="@id/splashHeroWrapper"
+        app:layout_constraintEnd_toEndOf="@id/splashHeroWrapper">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_splash_grapes" />
+    </FrameLayout>
+
+    <!-- Center Hero Section Container (Icon + Dynamic Brand Typography) -->
+    <LinearLayout
+        android:id="@+id/splashHeroWrapper"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:alpha="0"
+        android:scaleX="0.2"
+        android:scaleY="0.2"
+        app:layout_constraintBottom_toTopOf="@id/dotLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.43">
+
+        <!-- Hero Crisp 3D Green Cart Icon -->
+        <ImageView
+            android:id="@+id/splashGroceryImage"
+            android:layout_width="145dp"
+            android:layout_height="145dp"
+            android:src="@drawable/freshcart_hero_square"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/app_name" />
+
+        <!-- Brand Name: FreshCart -->
+        <LinearLayout
+            android:id="@+id/layoutBrandTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fresh"
+                android:textColor="#10B981"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cart"
+                android:textColor="#FFFFFF"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02" />
+        </LinearLayout>
+
+        <!-- Express Delivery Micro Pill -->
+        <LinearLayout
+            android:id="@+id/chipDelivery"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_splash_pill"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="5dp"
+            android:elevation="4dp">
+
+            <View
+                android:layout_width="7dp"
+                android:layout_height="7dp"
+                android:background="@drawable/bg_live_pulse_dot"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚡ 10-Minute Grocery Delivery"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#059669" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Animated Loading Indicator Wave -->
+    <LinearLayout
+        android:id="@+id/dotLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:alpha="0"
+        app:layout_constraintBottom_toTopOf="@id/tvSplashFooter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="5dp"
+            android:background="@drawable/dot_circle" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="5dp"
+            android:background="@drawable/dot_circle" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="5dp"
+            android:background="@drawable/dot_circle" />
+
+        <View
+            android:id="@+id/dot4"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="5dp"
+            android:background="@drawable/dot_circle" />
+    </LinearLayout>
+
+    <!-- Sleek Bottom Footer Note -->
+    <TextView
+        android:id="@+id/tvSplashFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Farm-Fresh Groceries Delivered in Minutes"
+        android:textColor="#94A3B8"
+        android:textSize="12sp"
+        android:alpha="0.75"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

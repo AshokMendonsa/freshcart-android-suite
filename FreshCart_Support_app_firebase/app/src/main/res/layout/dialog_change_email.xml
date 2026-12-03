@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_bg_rounded"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvTitleEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Change Email Address"
+        android:textColor="@color/primary_green"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvSubTitleEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update your account email address. You will need to enter your current password to authorize this action."
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:fontFamily="@font/poppins"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etNewEmail"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="New Email Address"
+        android:background="@drawable/custom_input_bg"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins"
+        android:inputType="textEmailAddress"
+        android:maxLines="1"
+        android:layout_marginBottom="12dp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:hintEnabled="false"
+        app:boxBackgroundMode="none"
+        app:passwordToggleEnabled="true"
+        app:passwordToggleTint="@color/text_secondary"
+        android:layout_marginBottom="20dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etCurrentPasswordEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Current Password"
+            android:background="@drawable/custom_input_bg"
+            android:paddingStart="12dp"
+            android:paddingEnd="48dp"
+            android:paddingVertical="0dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins"
+            android:inputType="textPassword"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnCancelEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Cancel"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@android:color/transparent"
+            android:fontFamily="@font/poppins"
+            android:textStyle="bold"
+            android:layout_marginRight="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Update Email"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary_green"
+            android:fontFamily="@font/poppins"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

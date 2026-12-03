@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="@color/border_light"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Top Row: Date & Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+            
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_calendar"
+                app:tint="@color/icon_gray"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:id="@+id/tvAdminChangelogDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="24 Jul 2026"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:textColor="@color/text_secondary"/>
+                
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+            
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAdminChangelogType"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:text="FEATURE"
+                android:textSize="10sp"
+                android:fontFamily="@font/poppins"
+                android:textColor="@color/primary_green_dark"
+                app:chipBackgroundColor="@color/action_secondary"
+                app:chipCornerRadius="6dp"
+                app:ensureMinTouchTargetSize="false"
+                app:chipStrokeWidth="0dp"
+                app:textStartPadding="8dp"
+                app:textEndPadding="8dp"/>
+        </LinearLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvAdminChangelogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Google integration update"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/poppins"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Version & Status info row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+            
+            <TextView
+                android:id="@+id/tvAdminChangelogVersion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="v1.12"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:background="@drawable/bg_edittext"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:layout_marginEnd="12dp"/>
+                
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                
+                <View
+                    android:id="@+id/viewStatusDot"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@drawable/bg_status_dot"
+                    android:layout_marginEnd="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvAdminChangelogStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ACTIVE"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/poppins"
+                    android:textStyle="bold"
+                    android:textColor="@color/status_online"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Description preview -->
+        <TextView
+            android:id="@+id/tvAdminChangelogDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Added Google login feature"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins"
+            android:textColor="@color/text_secondary"
+            android:lineSpacingMultiplier="1.5"
+            android:maxLines="3"
+            android:ellipsize="end"
+            android:layout_marginBottom="20dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider_color"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Action Buttons - sleek icon text buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdminChangelogEdit"
+                style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Edit"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                app:icon="@drawable/ic_admin_manage"
+                app:iconSize="18dp"
+                android:textColor="@color/text_secondary"
+                app:iconTint="@color/text_secondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdminChangelogToggle"
+                style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Hide"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                app:icon="@drawable/ic_visibility_off"
+                app:iconSize="18dp"
+                android:textColor="@color/text_secondary"
+                app:iconTint="@color/text_secondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdminChangelogDelete"
+                style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Delete"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                app:icon="@drawable/ic_delete_forever"
+                app:iconSize="18dp"
+                android:textColor="@color/danger_red"
+                app:iconTint="@color/danger_red" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Broccoli Stalk -->
+    <path
+        android:fillColor="#86EFAC"
+        android:pathData="M10,13H14V21C14,21.5 13.5,22 13,22H11C10.5,22 10,21.5 10,21V13Z" />
+    <!-- Broccoli Florette Foliage -->
+    <path
+        android:fillColor="#15803D"
+        android:pathData="M7,14C4.8,14 3,12.2 3,10C3,8.3 4.1,6.8 5.6,6.2C5.9,4.4 7.4,3 9.3,3C10.2,3 11,3.3 11.7,3.9C12.5,2.7 13.9,2 15.5,2C18,2 20,4 20,6.5C20.7,6.8 21.3,7.3 21.6,8C22.2,9.1 22,10.6 21.1,11.5C20.8,12.9 19.6,14 18,14H7Z" />
+</vector>

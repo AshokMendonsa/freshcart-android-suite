@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="1dp"
+    app:cardBackgroundColor="@color/bg_card"
+    app:strokeWidth="1dp"
+    app:strokeColor="#F3F4F6">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <!-- Product Image Container -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardSavedImage"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/border_light"
+            app:cardBackgroundColor="@color/bg_surface"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/imgSavedProduct"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerInside"
+                android:padding="4dp"
+                app:shapeAppearanceOverlay="@style/ShapeRoundedImage12"
+                android:src="@drawable/apple"
+                android:contentDescription="Product Image"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Product Details -->
+        <TextView
+            android:id="@+id/txtSavedProductName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:text="Fresh Apple"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/cardSavedImage"
+            app:layout_constraintEnd_toStartOf="@id/btnSavedRemove"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/txtSavedPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="₹120/kg"
+            android:textColor="#22C55E"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/cardSavedImage"
+            app:layout_constraintTop_toBottomOf="@id/txtSavedProductName"/>
+
+        <!-- Move to Cart Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMoveToCart"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:text="Move to Cart"
+            android:textColor="#22C55E"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:padding="0dp"
+            app:icon="@drawable/ic_plus"
+            app:iconTint="#22C55E"
+            app:iconSize="14dp"
+            app:layout_constraintStart_toEndOf="@id/cardSavedImage"
+            app:layout_constraintTop_toBottomOf="@id/txtSavedPrice"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <!-- Delete Button -->
+        <ImageView
+            android:id="@+id/btnSavedRemove"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Remove Saved Item"
+            android:padding="4dp"
+            android:src="@drawable/ic_delete"
+            app:tint="#9CA3AF"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

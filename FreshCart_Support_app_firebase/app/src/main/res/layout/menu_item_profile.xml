@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="match_parent"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center">
+    <ImageView
+        android:id="@+id/ivMenuProfileAvatar"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/profile_circle_bg"
+        android:padding="6dp"
+        android:src="@drawable/ic_profile_minimal"
+        android:contentDescription="Profile Settings"
+        android:tint="@color/white" />
+</RelativeLayout>

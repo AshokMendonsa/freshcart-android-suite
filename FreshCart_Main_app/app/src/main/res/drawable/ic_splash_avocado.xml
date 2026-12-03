@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Avocado Outer Skin -->
+    <path
+        android:fillColor="#15803D"
+        android:pathData="M12,2C8.5,2 6,6.5 6,13C6,17.5 8.7,21 12,21C15.3,21 18,17.5 18,13C18,6.5 15.5,2 12,2Z" />
+    <!-- Avocado Inner Light Flesh -->
+    <path
+        android:fillColor="#84CC16"
+        android:pathData="M12,4C9.5,4 7.5,7.5 7.5,13C7.5,16.8 9.5,19.5 12,19.5C14.5,19.5 16.5,16.8 16.5,13C16.5,7.5 14.5,4 12,4Z" />
+    <!-- Avocado Seed (Brown Pit) -->
+    <path
+        android:fillColor="#78350F"
+        android:pathData="M12,11.5C10.3,11.5 9,12.8 9,14.5C9,16.2 10.3,17.5 12,17.5C13.7,17.5 15,16.2 15,14.5C15,12.8 13.7,11.5 12,11.5Z" />
+</vector>
